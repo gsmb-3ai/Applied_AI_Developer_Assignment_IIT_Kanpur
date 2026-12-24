@@ -1,0 +1,1 @@
+# Applied_AI_Developer_Assignment_IIT_Kanpur
